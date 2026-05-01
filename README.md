@@ -25,10 +25,8 @@ The notebook includes:
 
 ## Files
 
-- `Pagal_panti.ipynb` - main Jupyter notebook
-- `wildfire_deliverable2_report.tex` - LaTeX report
+- `Wildfire_analysis.ipynb` - main Jupyter notebook
 - `README.md` - project overview
-- `requirements.txt` - Python dependencies
 
 Generated plot images may include:
 
