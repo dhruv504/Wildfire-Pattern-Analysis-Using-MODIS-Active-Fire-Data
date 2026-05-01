@@ -47,7 +47,7 @@ pip install -r requirements.txt
 2. Open the notebook:
 
 ```bash
-jupyter notebook Pagal_panti.ipynb
+jupyter notebook Wildfire_analysis.ipynb
 ```
 
 3. Update the dataset path in the notebook if needed:
